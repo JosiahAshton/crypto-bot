@@ -10,7 +10,7 @@
     "WLFI-USDT-SWAP"
   ],
   "last_screen": "2026-11-28 18:28:58+00:00",
-  "last_bar": "2026-12-01 22:00:00+00:00",
+  "last_bar": "2026-12-02 17:00:00+00:00",
   "portfolio": {
     "start_usd": 70.52,
     "state": {
@@ -20,8 +20,8 @@
         "cash": 119.77356653039291,
         "positions": {},
         "peak_equity": 136.37331856499057,
-        "day_key": "2026-12-01",
-        "day_start_equity": 122.10797541766492,
+        "day_key": "2026-12-02",
+        "day_start_equity": 119.77356653039291,
         "halted_until": null,
         "dead": false,
         "n_trades": 42,
@@ -36,8 +36,8 @@
         "cash": 226.8607850712318,
         "positions": {},
         "peak_equity": 370.86275825532704,
-        "day_key": "2026-12-01",
-        "day_start_equity": 245.75979707207281,
+        "day_key": "2026-12-02",
+        "day_start_equity": 226.8607850712318,
         "halted_until": null,
         "dead": false,
         "n_trades": 42,
@@ -52,8 +52,8 @@
         "cash": 23.322654402305716,
         "positions": {},
         "peak_equity": 417.57328086074324,
-        "day_key": "2026-12-01",
-        "day_start_equity": 28.951965840734943,
+        "day_key": "2026-12-02",
+        "day_start_equity": 23.322654402305716,
         "halted_until": null,
         "dead": false,
         "n_trades": 40,
@@ -68,8 +68,8 @@
         "cash": 207.69682924354373,
         "positions": {},
         "peak_equity": 434.7167693856179,
-        "day_key": "2026-12-01",
-        "day_start_equity": 234.8939372590289,
+        "day_key": "2026-12-02",
+        "day_start_equity": 207.69682924354373,
         "halted_until": null,
         "dead": false,
         "n_trades": 42,
@@ -104,14 +104,14 @@
     },
     "cooldown": {}
   },
-  "ticks": 945,
-  "updated_at": "2026-12-01 23:32:37+00:00",
+  "ticks": 946,
+  "updated_at": "2026-12-02 18:29:43+00:00",
   "last_prices": {
-    "BTC-USDT-SWAP": 59664.6,
-    "SOL-USDT-SWAP": 72.63,
-    "ZEC-USDT-SWAP": 824.81,
-    "TRUMP-USDT-SWAP": 0.8237,
-    "WLFI-USDT-SWAP": 0.01424
+    "BTC-USDT-SWAP": 59410.8,
+    "SOL-USDT-SWAP": 71.95,
+    "ZEC-USDT-SWAP": 784.49,
+    "TRUMP-USDT-SWAP": 0.779,
+    "WLFI-USDT-SWAP": 0.01302
   },
   "summary": [
     {
