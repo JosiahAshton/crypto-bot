@@ -369,3 +369,6 @@ time,book,symbol,module,side,entry,exit,qty,notional,leverage,margin,pnl,fees,fu
 2026-12-03 13:00:00+00:00,B_aggressive,BTC-USDT-SWAP,breakout,short,51159.484144,,0.004885822214703915,249.96,6.2,40.0578,,0.125,0.0,0,OPEN donchian break er=0.77 ext=0.64atr,143.1753
 2026-12-03 13:00:00+00:00,C_degen,BTC-USDT-SWAP,breakout,short,51159.577328,,0.0013428681873659779,68.7,6.2,11.0099,,0.0344,0.0,0,OPEN donchian break er=0.77 ext=0.64atr,1.0975
 2026-12-03 13:00:00+00:00,E_optimal,BTC-USDT-SWAP,breakout,short,51159.432095,,0.006864813618857024,351.2,6.2,56.2831,,0.1756,0.0,0,OPEN donchian break er=0.77 ext=0.64atr,91.4964
+2026-12-05 15:00:00+00:00,A_conservative,STRK-USDT-SWAP,breakout,long,0.045935,,255.19682692183892,11.72,2.0,5.9629,,0.0059,0.0,0,OPEN donchian break er=0.51 ext=0.42atr,102.9509
+2026-12-05 15:00:00+00:00,B_aggressive,STRK-USDT-SWAP,breakout,long,0.045935,,2576.839837664811,118.37,2.0,60.2099,,0.0592,0.0,0,OPEN donchian break er=0.51 ext=0.42atr,82.966
+2026-12-05 15:00:00+00:00,E_optimal,STRK-USDT-SWAP,breakout,long,0.045935,,3911.6990975020412,179.68,2.0,91.4,,0.0898,0.0,0,OPEN donchian break er=0.51 ext=0.42atr,0.0898
