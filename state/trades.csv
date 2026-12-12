@@ -372,3 +372,4 @@ time,book,symbol,module,side,entry,exit,qty,notional,leverage,margin,pnl,fees,fu
 2026-12-05 15:00:00+00:00,A_conservative,STRK-USDT-SWAP,breakout,long,0.045935,,255.19682692183892,11.72,2.0,5.9629,,0.0059,0.0,0,OPEN donchian break er=0.51 ext=0.42atr,102.9509
 2026-12-05 15:00:00+00:00,B_aggressive,STRK-USDT-SWAP,breakout,long,0.045935,,2576.839837664811,118.37,2.0,60.2099,,0.0592,0.0,0,OPEN donchian break er=0.51 ext=0.42atr,82.966
 2026-12-05 15:00:00+00:00,E_optimal,STRK-USDT-SWAP,breakout,long,0.045935,,3911.6990975020412,179.68,2.0,91.4,,0.0898,0.0,0,OPEN donchian break er=0.51 ext=0.42atr,0.0898
+2026-12-12 12:00:00+00:00,C_degen,STRK-USDT-SWAP,meanrev,long,0.03768,,187.05823035694502,7.05,6.5,1.0914,,0.0014,0.0,0,OPEN z=-3.52 bw=23pct rr=2.00,0.0056
