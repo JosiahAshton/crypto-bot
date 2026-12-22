@@ -1,21 +1,25 @@
 # Live scoreboard
 
-**Updated:** 2026-12-22 01:47:03 UTC &middot; tick #999 &middot; started 2026-08-14 at A$100.00 (US$70.52)
+**Updated:** 2026-12-22 08:02:31 UTC &middot; tick #1000 &middot; started 2026-08-14 at A$100.00 (US$70.52)
 
 **Trading:** BTC-USDT-SWAP, SOL-USDT-SWAP, ZEC-USDT-SWAP, PEPE-USDT-SWAP, WLD-USDT-SWAP
 
 | Book | USD | AUD | Return | Trades | Win% | Open | Liq | Fees | Funding |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Conservative 2% | $120.42 | A$170.76 | +70.8% | 50 | 38% | 1 | 0 | $2.38 | $0.30 |
-| Aggressive 8% | $217.22 | A$308.03 | +208.0% | 50 | 38% | 1 | 0 | $18.84 | $0.08 |
-| Degen 20% | $14.44 | A$20.48 | -79.5% | 49 | 35% | 1 | 0 | $17.44 | $3.45 |
-| Optimal 12% | $181.25 | A$257.03 | +157.0% | 50 | 38% | 1 | 0 | $27.72 | $0.14 |
+| Conservative 2% | $119.85 | A$169.96 | +70.0% | 51 | 37% | 1 | 0 | $2.42 | $0.30 |
+| Aggressive 8% | $213.13 | A$302.23 | +202.2% | 51 | 37% | 1 | 0 | $19.10 | $0.08 |
+| Degen 20% | $13.32 | A$18.89 | -81.1% | 50 | 34% | 1 | 0 | $17.50 | $3.45 |
+| Optimal 12% | $176.09 | A$249.71 | +149.7% | 51 | 37% | 1 | 0 | $28.04 | $0.14 |
 | Max Leverage 100x **DEAD** | $4.48 | A$6.35 | -93.6% | 15 | 7% | 0 | 0 | $23.78 | $2.72 |
 
 ## Recent closed trades
 
 | Time | Book | Symbol | Side | Module | Lev | PnL $ | Exit |
 |---|---|---|---|---|---:|---:|---|
+| 2026-12-22 05:00 | E_optimal | ETH-USDT-SWAP | long | breakout | 7.7x | -21.900 | stop |
+| 2026-12-22 05:00 | C_degen | ETH-USDT-SWAP | long | breakout | 7.7x | -4.385 | stop |
+| 2026-12-22 05:00 | B_aggressive | ETH-USDT-SWAP | long | breakout | 7.7x | -17.431 | stop |
+| 2026-12-22 05:00 | A_conservative | ETH-USDT-SWAP | long | breakout | 7.7x | -2.422 | stop |
 | 2026-12-21 17:00 | E_optimal | SOL-USDT-SWAP | long | breakout | 7.9x | -22.213 | stop |
 | 2026-12-21 17:00 | C_degen | SOL-USDT-SWAP | long | breakout | 7.9x | -4.474 | stop |
 | 2026-12-21 17:00 | B_aggressive | SOL-USDT-SWAP | long | breakout | 7.9x | -17.625 | stop |
@@ -37,10 +41,6 @@
 | 2026-12-17 01:00 | B_aggressive | ETH-USDT-SWAP | short | breakout | 8.3x | -26.249 | stop |
 | 2026-12-17 01:00 | A_conservative | ETH-USDT-SWAP | short | breakout | 8.3x | -2.668 | stop |
 | 2026-12-15 18:00 | C_degen | ETH-USDT-SWAP | short | breakout | 9.7x | -1.986 | stop |
-| 2026-12-15 14:00 | E_optimal | STRK-USDT-SWAP | long | breakout | 2.0x | -10.600 | time stop |
-| 2026-12-15 14:00 | B_aggressive | STRK-USDT-SWAP | long | breakout | 2.0x | -6.983 | time stop |
-| 2026-12-15 14:00 | A_conservative | STRK-USDT-SWAP | long | breakout | 2.0x | -0.692 | time stop |
-| 2026-12-13 12:00 | E_optimal | BTC-USDT-SWAP | short | breakout | 6.2x | +23.292 | time stop |
 
 ---
 
