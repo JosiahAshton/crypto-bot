@@ -10,7 +10,7 @@
     "WLD-USDT-SWAP"
   ],
   "last_screen": "2026-12-19 21:55:44+00:00",
-  "last_bar": "2026-12-22 20:00:00+00:00",
+  "last_bar": "2026-12-23 00:00:00+00:00",
   "portfolio": {
     "start_usd": 70.52,
     "state": {
@@ -20,8 +20,8 @@
         "cash": 117.27161284742795,
         "positions": {},
         "peak_equity": 136.70858193147762,
-        "day_key": "2026-12-22",
-        "day_start_equity": 120.51440616267482,
+        "day_key": "2026-12-23",
+        "day_start_equity": 117.27161284742795,
         "halted_until": null,
         "dead": false,
         "n_trades": 52,
@@ -36,8 +36,8 @@
         "cash": 194.83275921229415,
         "positions": {},
         "peak_equity": 370.86275825532704,
-        "day_key": "2026-12-22",
-        "day_start_equity": 217.9122568980219,
+        "day_key": "2026-12-23",
+        "day_start_equity": 194.83275921229415,
         "halted_until": null,
         "dead": false,
         "n_trades": 52,
@@ -52,8 +52,8 @@
         "cash": 10.48119280680821,
         "positions": {},
         "peak_equity": 417.57328086074324,
-        "day_key": "2026-12-22",
-        "day_start_equity": 14.609819936707298,
+        "day_key": "2026-12-23",
+        "day_start_equity": 10.48119280680821,
         "halted_until": null,
         "dead": false,
         "n_trades": 51,
@@ -68,8 +68,8 @@
         "cash": 153.4634042251336,
         "positions": {},
         "peak_equity": 434.7167693856179,
-        "day_key": "2026-12-22",
-        "day_start_equity": 182.11919339183362,
+        "day_key": "2026-12-23",
+        "day_start_equity": 153.4634042251336,
         "halted_until": null,
         "dead": false,
         "n_trades": 52,
@@ -102,21 +102,16 @@
       "E_optimal": [],
       "D_max_leverage": []
     },
-    "cooldown": {
-      "A_conservative|ZEC-USDT-SWAP": 4,
-      "B_aggressive|ZEC-USDT-SWAP": 4,
-      "C_degen|ZEC-USDT-SWAP": 4,
-      "E_optimal|ZEC-USDT-SWAP": 4
-    }
+    "cooldown": {}
   },
-  "ticks": 1002,
-  "updated_at": "2026-12-22 21:07:45+00:00",
+  "ticks": 1003,
+  "updated_at": "2026-12-23 01:21:59+00:00",
   "last_prices": {
-    "BTC-USDT-SWAP": 47318.9,
-    "SOL-USDT-SWAP": 60.02,
-    "ZEC-USDT-SWAP": 733.43,
-    "PEPE-USDT-SWAP": 4.0541e-06,
-    "WLD-USDT-SWAP": 0.2445
+    "BTC-USDT-SWAP": 47505.5,
+    "SOL-USDT-SWAP": 59.34,
+    "ZEC-USDT-SWAP": 757.63,
+    "PEPE-USDT-SWAP": 3.9384e-06,
+    "WLD-USDT-SWAP": 0.2451
   },
   "summary": [
     {
