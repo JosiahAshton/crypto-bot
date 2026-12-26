@@ -10,7 +10,7 @@
     "WLD-USDT-SWAP"
   ],
   "last_screen": "2026-12-19 21:55:44+00:00",
-  "last_bar": "2026-12-25 23:00:00+00:00",
+  "last_bar": "2026-12-26 05:00:00+00:00",
   "portfolio": {
     "start_usd": 70.52,
     "state": {
@@ -20,7 +20,7 @@
         "cash": 117.27161284742795,
         "positions": {},
         "peak_equity": 136.70858193147762,
-        "day_key": "2026-12-25",
+        "day_key": "2026-12-26",
         "day_start_equity": 117.27161284742795,
         "halted_until": null,
         "dead": false,
@@ -36,7 +36,7 @@
         "cash": 194.83275921229415,
         "positions": {},
         "peak_equity": 370.86275825532704,
-        "day_key": "2026-12-25",
+        "day_key": "2026-12-26",
         "day_start_equity": 194.83275921229415,
         "halted_until": null,
         "dead": false,
@@ -52,7 +52,7 @@
         "cash": 10.48119280680821,
         "positions": {},
         "peak_equity": 417.57328086074324,
-        "day_key": "2026-12-25",
+        "day_key": "2026-12-26",
         "day_start_equity": 10.48119280680821,
         "halted_until": null,
         "dead": false,
@@ -68,7 +68,7 @@
         "cash": 153.4634042251336,
         "positions": {},
         "peak_equity": 434.7167693856179,
-        "day_key": "2026-12-25",
+        "day_key": "2026-12-26",
         "day_start_equity": 153.4634042251336,
         "halted_until": null,
         "dead": false,
@@ -104,14 +104,14 @@
     },
     "cooldown": {}
   },
-  "ticks": 1015,
-  "updated_at": "2026-12-26 00:14:13+00:00",
+  "ticks": 1016,
+  "updated_at": "2026-12-26 06:13:13+00:00",
   "last_prices": {
-    "BTC-USDT-SWAP": 49748.2,
-    "SOL-USDT-SWAP": 61.18,
-    "ZEC-USDT-SWAP": 808.99,
-    "PEPE-USDT-SWAP": 3.9197e-06,
-    "WLD-USDT-SWAP": 0.2612
+    "BTC-USDT-SWAP": 48934.7,
+    "SOL-USDT-SWAP": 59.86,
+    "ZEC-USDT-SWAP": 794.02,
+    "PEPE-USDT-SWAP": 3.8897e-06,
+    "WLD-USDT-SWAP": 0.2581
   },
   "summary": [
     {
