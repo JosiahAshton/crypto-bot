@@ -10,7 +10,7 @@
     "WLD-USDT-SWAP"
   ],
   "last_screen": "2026-12-19 21:55:44+00:00",
-  "last_bar": "2026-12-26 05:00:00+00:00",
+  "last_bar": "2026-12-26 12:00:00+00:00",
   "portfolio": {
     "start_usd": 70.52,
     "state": {
@@ -104,14 +104,14 @@
     },
     "cooldown": {}
   },
-  "ticks": 1016,
-  "updated_at": "2026-12-26 06:13:13+00:00",
+  "ticks": 1017,
+  "updated_at": "2026-12-26 13:26:33+00:00",
   "last_prices": {
-    "BTC-USDT-SWAP": 48934.7,
-    "SOL-USDT-SWAP": 59.86,
-    "ZEC-USDT-SWAP": 794.02,
-    "PEPE-USDT-SWAP": 3.8897e-06,
-    "WLD-USDT-SWAP": 0.2581
+    "BTC-USDT-SWAP": 49339.0,
+    "SOL-USDT-SWAP": 60.14,
+    "ZEC-USDT-SWAP": 812.72,
+    "PEPE-USDT-SWAP": 3.8794e-06,
+    "WLD-USDT-SWAP": 0.2597
   },
   "summary": [
     {
