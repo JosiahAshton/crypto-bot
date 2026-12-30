@@ -9,7 +9,7 @@
     "XRP-USDT-SWAP"
   ],
   "last_screen": "2026-12-26 22:04:13+00:00",
-  "last_bar": "2026-12-30 00:00:00+00:00",
+  "last_bar": "2026-12-30 07:00:00+00:00",
   "portfolio": {
     "start_usd": 70.52,
     "state": {
@@ -103,13 +103,13 @@
     },
     "cooldown": {}
   },
-  "ticks": 1031,
-  "updated_at": "2026-12-30 01:13:41+00:00",
+  "ticks": 1032,
+  "updated_at": "2026-12-30 08:01:31+00:00",
   "last_prices": {
-    "BTC-USDT-SWAP": 48005.0,
-    "SOL-USDT-SWAP": 59.25,
-    "ETH-USDT-SWAP": 1534.51,
-    "XRP-USDT-SWAP": 0.7486
+    "BTC-USDT-SWAP": 48650.9,
+    "SOL-USDT-SWAP": 60.09,
+    "ETH-USDT-SWAP": 1575.5,
+    "XRP-USDT-SWAP": 0.7568
   },
   "summary": [
     {
