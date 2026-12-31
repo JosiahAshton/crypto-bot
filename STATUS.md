@@ -1,15 +1,15 @@
 # Live scoreboard
 
-**Updated:** 2026-12-31 02:25:22 UTC &middot; tick #1035 &middot; started 2026-08-14 at A$100.00 (US$70.52)
+**Updated:** 2026-12-31 09:44:31 UTC &middot; tick #1036 &middot; started 2026-08-14 at A$100.00 (US$70.52)
 
 **Trading:** BTC-USDT-SWAP, SOL-USDT-SWAP, ETH-USDT-SWAP, XRP-USDT-SWAP
 
 | Book | USD | AUD | Return | Trades | Win% | Open | Liq | Fees | Funding |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Conservative 2% | $114.88 | A$162.91 | +62.9% | 53 | 36% | 1 | 0 | $2.55 | $0.32 |
-| Aggressive 8% | $178.86 | A$253.64 | +153.6% | 53 | 36% | 1 | 0 | $20.02 | $0.18 |
-| Degen 20% | $8.33 | A$11.81 | -88.2% | 52 | 33% | 1 | 0 | $17.62 | $3.47 |
-| Optimal 12% | $134.57 | A$190.83 | +90.8% | 53 | 36% | 1 | 0 | $29.12 | $0.26 |
+| Conservative 2% | $114.53 | A$162.41 | +62.4% | 53 | 36% | 1 | 0 | $2.55 | $0.32 |
+| Aggressive 8% | $176.73 | A$250.62 | +150.6% | 53 | 36% | 1 | 0 | $20.02 | $0.20 |
+| Degen 20% | $8.08 | A$11.46 | -88.5% | 52 | 33% | 1 | 0 | $17.62 | $3.47 |
+| Optimal 12% | $132.16 | A$187.41 | +87.4% | 53 | 36% | 1 | 0 | $29.12 | $0.28 |
 | Max Leverage 100x **DEAD** | $4.48 | A$6.35 | -93.6% | 15 | 7% | 0 | 0 | $23.78 | $2.72 |
 
 ## Recent closed trades
