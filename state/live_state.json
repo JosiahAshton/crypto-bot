@@ -9,14 +9,14 @@
     "XRP-USDT-SWAP"
   ],
   "last_screen": "2026-12-26 22:04:13+00:00",
-  "last_bar": "2026-12-31 21:00:00+00:00",
+  "last_bar": "2027-01-01 10:00:00+00:00",
   "portfolio": {
     "start_usd": 70.52,
     "state": {
       "A_conservative": {
         "name": "A_conservative",
         "label": "Conservative 2%",
-        "cash": 109.76794169829098,
+        "cash": 109.76625359812778,
         "positions": {
           "ETH-USDT-SWAP": {
             "symbol": "ETH-USDT-SWAP",
@@ -32,28 +32,28 @@
             "trail_atr": null,
             "liq_price": 1484.9012417032816,
             "opened_at": "2026-12-31 01:00:00+00:00",
-            "bars_held": 21,
+            "bars_held": 34,
             "max_bars": 240,
             "extreme": 1640.7890069064288,
             "fees_paid": 0.025227194702263527,
-            "funding_paid": 0.005035920848836932
+            "funding_paid": 0.006724021012041608
           }
         },
         "peak_equity": 136.70858193147762,
-        "day_key": "2026-12-31",
-        "day_start_equity": 114.79358325945657,
+        "day_key": "2027-01-01",
+        "day_start_equity": 113.33193456601262,
         "halted_until": null,
         "dead": false,
         "n_trades": 53,
         "n_wins": 19,
         "n_liquidations": 0,
         "fees_total": 2.5547841676854355,
-        "funding_total": 0.32333249973727934
+        "funding_total": 0.32502059990048404
       },
       "B_aggressive": {
         "name": "B_aggressive",
         "label": "Aggressive 8%",
-        "cash": 147.1242017980261,
+        "cash": 147.11371042322716,
         "positions": {
           "ETH-USDT-SWAP": {
             "symbol": "ETH-USDT-SWAP",
@@ -69,28 +69,28 @@
             "trail_atr": null,
             "liq_price": 1484.905137090109,
             "opened_at": "2026-12-31 01:00:00+00:00",
-            "bars_held": 21,
+            "bars_held": 34,
             "max_bars": 240,
             "extreme": 1640.7933112383969,
             "fees_paid": 0.1567849200108506,
-            "funding_paid": 0.031297747748896335
+            "funding_paid": 0.04178912254781775
           }
         },
         "peak_equity": 370.86275825532704,
-        "day_key": "2026-12-31",
-        "day_start_equity": 178.35814664995175,
+        "day_key": "2027-01-01",
+        "day_start_equity": 169.2733222307968,
         "halted_until": null,
         "dead": false,
         "n_trades": 53,
         "n_wins": 19,
         "n_liquidations": 0,
         "fees_total": 20.01783156003647,
-        "funding_total": 0.2084668109547451
+        "funding_total": 0.2189581857536665
       },
       "C_degen": {
         "name": "C_degen",
         "label": "Degen 20%",
-        "cash": 4.647420510659102,
+        "cash": 4.646204883646963,
         "positions": {
           "ETH-USDT-SWAP": {
             "symbol": "ETH-USDT-SWAP",
@@ -106,28 +106,28 @@
             "trail_atr": null,
             "liq_price": 1484.9010326378284,
             "opened_at": "2026-12-31 01:00:00+00:00",
-            "bars_held": 21,
+            "bars_held": 34,
             "max_bars": 240,
             "extreme": 1640.7887758928855,
             "fees_paid": 0.018166490159344004,
-            "funding_paid": 0.003626444418569505
+            "funding_paid": 0.004842071430708451
           }
         },
         "peak_equity": 417.57328086074324,
-        "day_key": "2026-12-31",
-        "day_start_equity": 8.266462146310865,
+        "day_key": "2027-01-01",
+        "day_start_equity": 7.213911454717653,
         "halted_until": null,
         "dead": false,
         "n_trades": 52,
         "n_wins": 17,
         "n_liquidations": 0,
         "fees_total": 17.620886278596675,
-        "funding_total": 3.4725025713735054
+        "funding_total": 3.4737181983856447
       },
       "E_optimal": {
         "name": "E_optimal",
         "label": "Optimal 12%",
-        "cash": 98.79875435559204,
+        "cash": 98.7869314198289,
         "positions": {
           "ETH-USDT-SWAP": {
             "symbol": "ETH-USDT-SWAP",
@@ -143,23 +143,23 @@
             "trail_atr": null,
             "liq_price": 1484.9057262982074,
             "opened_at": "2026-12-31 01:00:00+00:00",
-            "bars_held": 21,
+            "bars_held": 34,
             "max_bars": 240,
             "extreme": 1640.7939623026853,
             "fees_paid": 0.17668406752902363,
-            "funding_paid": 0.035270044990098455
+            "funding_paid": 0.0470929807532315
           }
         },
         "peak_equity": 434.7167693856179,
-        "day_key": "2026-12-31",
-        "day_start_equity": 133.99691256391517,
+        "day_key": "2027-01-01",
+        "day_start_equity": 123.75890568888121,
         "halted_until": null,
         "dead": false,
         "n_trades": 53,
         "n_wins": 19,
         "n_liquidations": 0,
         "fees_total": 29.120589489888268,
-        "funding_total": 0.2924245276111705
+        "funding_total": 0.30424746337430353
       },
       "D_max_leverage": {
         "name": "D_max_leverage",
@@ -187,47 +187,47 @@
     },
     "cooldown": {}
   },
-  "ticks": 1038,
-  "updated_at": "2026-12-31 22:50:33+00:00",
+  "ticks": 1039,
+  "updated_at": "2027-01-01 11:49:33+00:00",
   "last_prices": {
-    "BTC-USDT-SWAP": 49654.3,
-    "SOL-USDT-SWAP": 60.24,
-    "ETH-USDT-SWAP": 1608.27,
-    "XRP-USDT-SWAP": 0.7432
+    "BTC-USDT-SWAP": 49493.0,
+    "SOL-USDT-SWAP": 60.68,
+    "ETH-USDT-SWAP": 1615.41,
+    "XRP-USDT-SWAP": 0.7495
   },
   "summary": [
     {
       "book": "Conservative 2%",
-      "equity": 113.76,
-      "return_pct": 61.3,
+      "equity": 113.98,
+      "return_pct": 61.6,
       "peak": 136.71,
-      "max_dd_pct": 16.8,
+      "max_dd_pct": 16.6,
       "trades": 53,
       "win_rate": 35.8,
       "liquidations": 0,
       "fees": 2.55,
-      "funding": 0.32,
+      "funding": 0.33,
       "open": 1,
       "dead": false
     },
     {
       "book": "Aggressive 8%",
-      "equity": 171.95,
-      "return_pct": 143.8,
+      "equity": 173.31,
+      "return_pct": 145.8,
       "peak": 370.86,
-      "max_dd_pct": 53.6,
+      "max_dd_pct": 53.3,
       "trades": 53,
       "win_rate": 35.8,
       "liquidations": 0,
       "fees": 20.02,
-      "funding": 0.21,
+      "funding": 0.22,
       "open": 1,
       "dead": false
     },
     {
       "book": "Degen 20%",
-      "equity": 7.52,
-      "return_pct": -89.3,
+      "equity": 7.68,
+      "return_pct": -89.1,
       "peak": 417.57,
       "max_dd_pct": 98.2,
       "trades": 52,
@@ -240,15 +240,15 @@
     },
     {
       "book": "Optimal 12%",
-      "equity": 126.78,
-      "return_pct": 79.8,
+      "equity": 128.31,
+      "return_pct": 81.9,
       "peak": 434.72,
-      "max_dd_pct": 70.8,
+      "max_dd_pct": 70.5,
       "trades": 53,
       "win_rate": 35.8,
       "liquidations": 0,
       "fees": 29.12,
-      "funding": 0.29,
+      "funding": 0.3,
       "open": 1,
       "dead": false
     },
